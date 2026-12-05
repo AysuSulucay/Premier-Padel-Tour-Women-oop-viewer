@@ -1,0 +1,98 @@
+{
+  "gemma-triay-pons": {
+    "rank": 1,
+    "full_name": "Gemma Triay Pons",
+    "nationality": "ESP",
+    "points": 14740
+  },
+  "paula-josemaria-martin": {
+    "rank": 3,
+    "full_name": "Paula Josemaria Martin",
+    "nationality": "ESP",
+    "points": 12760
+  },
+  "beatriz-gonzalez-fernandez": {
+    "rank": 3,
+    "full_name": "Beatriz Gonzalez Fernandez",
+    "nationality": "ESP",
+    "points": 12760
+  },
+  "ariana-sanchez-fallada": {
+    "rank": 5,
+    "full_name": "Ariana Sanchez Fallada",
+    "nationality": "ESP",
+    "points": 12320
+  },
+  "andrea-ustero-prieto": {
+    "rank": 5,
+    "full_name": "Andrea Ustero Prieto",
+    "nationality": "ESP",
+    "points": 12320
+  },
+  "claudia-fernandez-sanchez": {
+    "rank": 7,
+    "full_name": "Claudia Fernandez Sanchez",
+    "nationality": "ESP",
+    "points": 10160
+  },
+  "martina-calvo": {
+    "rank": 8,
+    "full_name": "Martina Calvo",
+    "nationality": "ESP",
+    "points": 9515
+  },
+  "sofia-araujo": {
+    "rank": 9,
+    "full_name": "Sofia Araujo",
+    "nationality": "POR",
+    "points": 5370
+  },
+  "claudia-jensen": {
+    "rank": 10,
+    "full_name": "Claudia Jensen",
+    "nationality": "ARG",
+    "points": 4950
+  },
+  "marta-ortega-gallego": {
+    "rank": 11,
+    "full_name": "Marta Ortega Gallego",
+    "nationality": "ESP",
+    "points": 4725
+  },
+  "tamara-icardo-alcorisa": {
+    "rank": 12,
+    "full_name": "Tamara Icardo Alcorisa",
+    "nationality": "ESP",
+    "points": 4515
+  },
+  "marina-guinart-espana": {
+    "rank": 13,
+    "full_name": "Marina Guinart España",
+    "nationality": "ESP",
+    "points": 3800
+  },
+  "alejandra-alonso-de-villa": {
+    "rank": 14,
+    "full_name": "Alejandra Alonso De Villa",
+    "nationality": "ESP",
+    "points": 3470
+  },
+  "alejandra-salazar-bengoechea": {
+    "rank": 15,
+    "full_name": "Alejandra Salazar Bengoechea",
+    "nationality": "ESP",
+    "points": 3110
+  },
+  "veronica-virseda-sanchez": {
+    "rank": 16,
+    "full_name": "Veronica Virseda Sanchez",
+    "nationality": "ESP",
+    "points": 2990
+  },
+  "aranzazu-osoro": {
+    "rank": 17,
+    "full_name": "Aranzazu Osoro",
+    "nationality": "ARG",
+    "points": 2955
+  }
+}
